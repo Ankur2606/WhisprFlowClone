@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.env
+.vscode/
+**/*.rs.bk
+/.env.local
+/target/
+**/Cargo.lock
+**/*.lock
+target/
