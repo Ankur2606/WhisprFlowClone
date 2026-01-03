@@ -2,7 +2,7 @@
 
 A desktop voice-to-text application built with **Tauri v2 + React + Deepgram**. Hold `Ctrl+Space` to record your voice, release to transcribe and auto-paste at your cursor position.
 
-> **📥 Download**: The built executable is available at `wispr-flow-clone.exe` in the root folder. Download it to your Windows desktop to try it out!
+> **📥 Download**: The built executable is available at `whisprflowclone.exe` in the root folder. Download it to your Windows desktop to try it out!
 
 ---
 
@@ -181,7 +181,7 @@ WhisprClone/
 │   │   └── sorry.mp3             # No speech detected
 │   └── favicon.ico
 │
-└── wispr-flow-clone.exe          # 📥 Built executable (Windows)
+└── whisprflowclone.exe           # 📥 Built executable (Windows)
 ```
 
 ---
@@ -343,7 +343,7 @@ npm run tauri:dev
 # Build for production
 npm run tauri:build
 
-# Output: src-tauri/target/release/wispr-flow-clone.exe
+# Output: src-tauri/target/release/whisprflowclone.exe
 ```
 
 ---
